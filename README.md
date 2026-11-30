@@ -8,6 +8,10 @@ We're Scarlet Louise C. Lawas and Twyla Flaire T. Javier from G9 Cesium. This re
 | --- | --- | --- |
 |Lawas|Repository Owner|[slclawas30-svg](https://github.com/slclawas30-svg)|
 |Javier| Developer|[tftjavier30-design](https://github.com/tftjavier30-design)|
+## Tools We Use
+* GitHub
+* Gmail
+* Messenger
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals 
