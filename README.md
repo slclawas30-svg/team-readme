@@ -1,7 +1,7 @@
 # team-readme
 # Javier Lawas
 ## About
-This repository is for our branching and merge conflict activity.
+I'am Scarlet Louise C. Lawas from G9 Cesium.
 ## Members
 | Name | Role | GitHub Username |
 | --- | --- | --- |
