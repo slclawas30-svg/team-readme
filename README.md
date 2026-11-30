@@ -1,5 +1,12 @@
 # team-readme
 # Javier Lawas
+## Table of Contents
+- [About](#about)
+- [Members](#members)
+- [Tools We Use](#tools-we-use)
+- [Meeting Schedule](#meeting-schedule)
+- [Contact](#contact)
+- [Learning Goals](#learning-goals)
 ## About
 This repository is for our branching and merge conflict activity.
 
