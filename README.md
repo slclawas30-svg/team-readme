@@ -1,7 +1,8 @@
 # team-readme
 # Javier Lawas
 ## About
-I'am Scarlet Louise C. Lawas from G9 Cesium.
+
+We're Scarlet Louise C. Lawas and Twyla Flaire T. Javier from G9 Cesium. This repository is part of our coursework for our FA in Comsci, Section Cesium, taught by Sir Kyle Enorio.
 ## Members
 | Name | Role | GitHub Username |
 | --- | --- | --- |
@@ -9,3 +10,7 @@ I'am Scarlet Louise C. Lawas from G9 Cesium.
 |Javier| Developer|[tftjavier30-design](https://github.com/tftjavier30-design)|
 ## Contact
 Ask us questions through the Issues tab.
+## Learning Goals 
+  - Improve *time management* so I can stay ahead of deadlines without last-minute cramming
+  - Deepen my understanding of *problem-solving* across technical and analytical coursework
+  - *Communicate* clearly and collaborate effectively with teammates during group activities
