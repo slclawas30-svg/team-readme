@@ -1,7 +1,7 @@
 # team-readme
 # Javier Lawas
 ## About
-This repository is for our branching and merge conflict activity.
+This repository is part of our coursework for our FA in Comsci, Section Cesium, taught by Sir Kyle Enorio.
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals 
